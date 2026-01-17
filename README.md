@@ -4,7 +4,7 @@ Ce projet vise à analyser les données transactionnelles d'une entreprise E-com
 
 
 
- Objectifs Stratégiques
+Objectifs Stratégiques
 
 Évaluer la performance des ventes, des produits et des régions.
 
@@ -82,7 +82,7 @@ mon\_projet\_2/
 
 3\. Guide d'Exécution et Reproducibilité
 
-🛠️ Prérequis Logiciels
+️ Prérequis Logiciels
 
 R (version 4.0.0 ou supérieure recommandée).
 
@@ -92,7 +92,7 @@ RStudio (IDE recommandé pour l'exécution des scripts).
 
 
 
- Librairies R Requises
+Librairies R Requises
 
 Le projet utilise les packages suivants. Ils doivent être installés et chargés dans la session pour assurer le bon fonctionnement du code.
 
